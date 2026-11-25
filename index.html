@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Mania | Sua Loja Gamer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="topo">
+
+    <header>
+        <h1>GAME MANIA</h1>
+        <p>O universo gamer começa aqui!</p>
+        <nav>
+            <a href="login.html">Login</a>
+    <a href="index.html">Início</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#novidades">Novidades</a>
+    <a href="login.html">Entrar</a>
+</nav>
+    </header>
+<section id="banner">
+    <img src="img/banner-gamer.jpeg" alt="Setup gamer com iluminação RGB">
+    <h2>Prepare-se para vencer!</h2>
+    <p>Encontre os melhores equipamentos para sua experiência gamer.</p>
+    <a href="#produtos">Confira nossos produtos</a>
+</section>
+<section id="produtos">
+    <h2>Produtos em destaque</h2>
+<div class="filtros">
+    <button onclick="filtrarProdutos('todos')">Todos</button>
+    <button onclick="filtrarProdutos('audio')">Áudio</button>
+    <button onclick="filtrarProdutos('mouse')">Mouse</button>
+    <button onclick="filtrarProdutos('teclado')">Teclado</button>
+</div>
+    <div class="produto" data-categoria="audio">
+        <img class="imagem-headset" src="img/headset-gamer.jpeg" alt="Headset Gamer">
+        <h3>Headset Gamer</h3>
+        <p>Áudio imersivo para suas partidas.</p>
+        <p class="preco">R$ 199,90</p>
+    </div>
+
+    <div class="produto" data-categoria="mouse">
+        <img class="imagem-mouse" src="img/mouse-gamer.jpeg" alt="Mouse Gamer">
+        <h3>Mouse Gamer</h3>
+        <p>Precisão e velocidade em cada movimento.</p>
+        <p class="preco">R$ 129,90</p>
+    </div>
+
+    <div class="produto" data-categoria="teclado">
+        <img class="imagem-teclado" src="img/teclado-gamer.jpeg" alt="Teclado Gamer">
+        <h3>Teclado Gamer</h3>
+        <p>Desempenho para suas melhores jogadas.</p>
+        <p class="preco">R$ 249,90</p>
+    </div>
+</section>
+<section id="novidades">
+    <h2>Novidades do mundo gamer</h2>
+
+    <article>
+        <h3>Novos lançamentos</h3>
+        <p>Fique por dentro dos lançamentos e das tendências do universo dos games.</p>
+    </article>
+
+    <article>
+        <h3>Dicas para gamers</h3>
+        <p>Confira dicas para melhorar seu desempenho nas partidas.</p>
+    </article>
+</section>
+<section id="galeria">
+    <h2>Galeria Gamer</h2>
+    <p>Confira o universo que inspira nossos jogadores!</p>
+    <img class="imagem-galeria" src="img/setup-gamer.png" alt="Setup Gamer">
+</section>
+<div class="voltar-topo">
+    <a href="#topo">⬆ Voltar ao início</a>
+</div>
+<footer>
+    <p>© 2026 Game Mania. Todos os direitos reservados.</p>
+    <p>Seu universo gamer começa aqui!</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
